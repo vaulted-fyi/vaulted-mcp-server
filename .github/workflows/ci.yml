@@ -27,7 +27,7 @@ jobs:
         if: steps.node-cache.outputs.cache-hit != 'true'
       - run: npm run lint
       - run: npm run test -- --reporter=default --reporter=junit --outputFile.junit=test-results/junit.xml
-      - uses: testglance/action@ae4f74d87d94b7dd60d922b629ad641f9c8eee2f # v1
+      - uses: testglance/action@b1cf356d282a2c1efb7d4f459aa8db1b27a27651 # v1
         if: always()
         with:
           github-token: ${{ github.token }}
