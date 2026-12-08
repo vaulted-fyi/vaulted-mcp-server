@@ -67,8 +67,8 @@
     "open": "^11.0.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@types/node": "25.9.12",
     "@vitest/coverage-v8": "4.1.12",
