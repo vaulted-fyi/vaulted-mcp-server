@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@vaulted/mcp-server)](https://www.npmjs.com/package/@vaulted/mcp-server)
 [![license](https://img.shields.io/npm/l/@vaulted/mcp-server)](LICENSE)
+[![Vaulted MCP on mcprush](https://mcprush.com/badge/vaulted-mcp/score.svg)](https://mcprush.com/to/vaulted-mcp?ref=badge)
 
 Share encrypted, self-destructing secrets directly from Claude Desktop, Cursor, Windsurf, and any MCP-compatible AI tool.
 
